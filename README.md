@@ -1,20 +1,18 @@
 <h1 align="center"><a href="#">&#x200B;</a>Hi 👋, I'm Harshit Shukla</h1>
 <h3 align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=800&pause=1000&center=true&multiline=true&repeat=false&random=false&width=600&height=70&lines=Experience+in+MERN+Stack+Development;Proficient+in+Machine+Learning+and+DSA" alt="Typing SVG" /></a>
 </h3>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif" alt="harshit"
       width="200"
-      height="70" /></p>
+      height="100" /></p>
 
 <!-- - 🔭 I’m currently working on **MERN** -->
-- 👯 I’m looking to collaborate on **MERN Stack**
-- 🌱 Learning **Data Science and Machine Learning**
+- 👯 I’m looking to collaborate in **Machine Learning projects**
+- 🌱 Engaged with **Data Science and Machine Learning**
 - 👨‍💻 Look out all my projects <a href="https://github.com/harshit-8118/my_workings/" target="blank">here</a>.
 - 💬 Ask me about **DSA, Machine Learning, C++, Python, Problem Solving, Frontend, MERN stack, MySQL, Tailwind...**
 - 📫 Reach me with mail **hharshit8118@gmail.com**
 - 📄 Watch my :point_right:	 <a href="https://hharshit8118.netlify.app" target="blank">portfolio</a>
-- ⚡ Fun fact **Techs are too fast should I race ? :grinning:**
 
 <h3><a href="#">&#x200B;</a>Connect with me:</h3>
 <hr />
