@@ -7,12 +7,8 @@
       height="100" /></p>
 
 <!-- - 🔭 I’m currently working on **MERN** -->
-- 👯 I’m looking to collaborate in **Machine Learning projects**
-- 🌱 Engaged with **Data Science and Machine Learning**
-- 👨‍💻 Look out all my projects <a href="https://github.com/harshit-8118/my_workings/" target="blank">here</a>.
+- 👯 I’m looking to collaborate in **None**
 - 💬 Ask me about **DSA, Machine Learning, C++, Python, Problem Solving, Frontend, MERN stack, MySQL, Tailwind...**
-- 📫 Reach me with mail **hharshit8118@gmail.com**
-- 📄 Watch my :point_right:	 <a href="https://hharshit8118.netlify.app" target="blank">portfolio</a>
 
 <h3><a href="#">&#x200B;</a>Connect with me:</h3>
 <hr />
