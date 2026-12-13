@@ -7,8 +7,8 @@
       height="100" /></p>
 
 <!-- - 🔭 I’m currently working on **MERN** -->
-- 👯 I’m looking to collaborate in **None**
-- 💬 Ask me about **DSA, Machine Learning, C++, Python, Problem Solving, Frontend, MERN stack, MySQL, Tailwind...**
+- 👯 I'm open to collaborate in computer vision projects.
+- 💬 Ask me about **AI, Machine Learning, DSA, C++, Python, Problem Solving, Frontend, MERN stack, MySQL, Tailwind...**
 
 <h3><a href="#">&#x200B;</a>Connect with me:</h3>
 <hr />
